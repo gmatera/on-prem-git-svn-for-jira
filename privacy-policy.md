@@ -1,9 +1,9 @@
 # Privacy Policy: On-Prem Git & SVN for Jira Cloud
 
-*Last updated: 10 November 2026.*
+*Last updated: 30 December 2026.*
 
 This policy explains what data the Atlassian Marketplace app **On-Prem Git & SVN for Jira Cloud** (the
-"App") processes, why, where it is kept and for how long. The App is provided by **Sasso di Matera Giuseppe
+"App") processes, why, where it is kept and for how long. The App is provided by **Sassi di Matera Giuseppe
 S.a.s.** (Via Clefi 2, 20146 Milano (MI), Italy, VAT IT13043470965), "we" in this policy. Contact: **support@steadyseam.com**.
 
 ## 1. How the App works

@@ -1,9 +1,9 @@
 # Data Processing Addendum: On-Prem Git & SVN for Jira Cloud
 
-*Last updated: 10 November 2026.*
+*Last updated: 30 December 2026.*
 
 This Data Processing Addendum ("DPA") forms part of the agreement under which the customer ("Customer")
-uses the Atlassian Marketplace app **On-Prem Git & SVN for Jira Cloud** (the "App") provided by **Sasso di
+uses the Atlassian Marketplace app **On-Prem Git & SVN for Jira Cloud** (the "App") provided by **Sassi di
 Matera Giuseppe S.a.s.** (Via Clefi 2, 20146 Milano (MI), Italy, VAT IT13043470965) ("Provider"). It applies to personal data
 processed by the App on behalf of the Customer, as required by Article 28 of Regulation (EU) 2016/679
 ("GDPR") and by similar laws.
